@@ -1,6 +1,6 @@
 # Project Status
 
-_Last updated: 2026-11-11_
+_Last updated: 2026-12-08_
 
 ## Current stage: Stage 1 (Application foundation) is complete
 
@@ -32,6 +32,14 @@ _Last updated: 2026-11-11_
 - `npm run build`: passed
 
 Automated accessibility scans don't replace a manual check with a screen reader. That hasn't been done yet.
+
+## Legal launch gates (from docs/COMPLIANCE.md, 2026-12-08)
+
+- **Before Stage 2 goes public:** final product name (no "Twitch" in it) + IPO trade mark search, privacy notice, terms of service, cookie section, business details, retake the ICO fee self-check.
+- **Before Stage 3 goes live:** DPIA written first (chatters' data is "invisible processing" and profiling), controller vs processor decision, legitimate-interests test, public privacy notice for chatters, retention limits, Twitch Developer Agreement check.
+- **Before Stage 4 goes live:** extend the DPIA for automatic bans; safeguards for automated decisions (tell people, appeal route, human review; manual stays the default).
+- **Before charging money:** consumer terms, cancellation rights, VAT-inclusive prices, DMCC subscription rules.
+- Items marked "Needs solicitor" in COMPLIANCE.md need legal advice before public launch.
 
 ## Known issues / TODO
 
